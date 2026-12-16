@@ -39,7 +39,7 @@ jobs:
             mkdir -p _src
             unzip -q -o "$ZIP" -d _src
             shopt -s dotglob
-            mv _src/* .
+            cp -a_src/..
             rm -rf _src
           fi
           ls -la | head -20
